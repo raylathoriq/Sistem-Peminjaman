@@ -1,0 +1,42 @@
+# Kiro IDE
+.kiro/
+
+# Composer
+vendor/
+composer.lock
+
+# Upload files (user uploaded files)
+User/upload/*
+!User/upload/.gitkeep
+
+# Database config (optional - jika ada password sensitif)
+# Admin/config/config.php
+# User/config/config.php
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Backup/temp files
+*~
+*.bak
+*.tmp
+Admin - Copy/
+
+# Logs
+*.log
+error_log
+debug.log
+
+# Environment files
+.env
+.env.local
